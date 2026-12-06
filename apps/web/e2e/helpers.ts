@@ -37,5 +37,7 @@ export async function signIn(page: Page, provider: 'Google' | 'GitHub', next = '
     await page.getByLabel(/I accept the Terms/).check();
     await page.getByLabel('I am 18 or older.').check();
     await page.getByRole('button', { name: 'Create my account' }).click();
+    // The form moves on with router.push after saving: wait for it, or a caller that navigates next races the push.
+    await page.waitForURL((u) => u.pathname !== '/account/welcome');
   }
 }
