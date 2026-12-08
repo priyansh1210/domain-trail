@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-l-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-l-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-l-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-l-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-l-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-l-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-l-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

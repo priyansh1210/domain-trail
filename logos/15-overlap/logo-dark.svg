@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&amp;display=swap');</style>
+<g transform="translate(6 6) scale(0.5667)">
+<defs><clipPath id="15-overlap-ld-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#3FB8DA"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#5CCBEA"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#FFFFFF" clip-path="url(#15-overlap-ld-c)"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#FFFFFF">Domain</tspan><tspan fill="#3FB8DA"> Trail</tspan></text>
+</svg>

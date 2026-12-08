@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#5CCBEA" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#5CCBEA" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#5CCBEA" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#5CCBEA" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M30 16H90" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#5CCBEA" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#F2B451" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#F2B451" stroke="#0F1E33" stroke-width="2.5"/>
+</svg>

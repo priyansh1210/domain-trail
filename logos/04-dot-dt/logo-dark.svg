@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&amp;display=swap');</style>
+<g transform="translate(6 6) scale(0.5667)">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#3FB8DA"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#3FB8DA"/>
+<circle cx="48" cy="69" r="16" stroke="#FFFFFF"/>
+<path d="M64 24V85" stroke="#FFFFFF"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#F2B451"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#FFFFFF">Domain</tspan><tspan fill="#3FB8DA"> Trail</tspan></text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</svg>

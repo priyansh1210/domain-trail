@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-l-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-l-c)"/>
+</svg>

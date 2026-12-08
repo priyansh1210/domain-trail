@@ -1,0 +1,1710 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<title>Domain Trail Logos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Manrope:wght@700;800&display=swap">
+<style>
+  /* Layout: a short brief, then one card per concept in a two-column grid; each card shows the mark large on
+     light and dark, at app-icon, 32 px and 16 px sizes, and as the full logo with the name. */
+  :root {
+    --bg: #f4f7fa;
+    --surface: #ffffff;
+    --ink: #0f1e33;
+    --muted: #566578;
+    --line: #dce3eb;
+    --teal: #0b6a88;
+    --soft: #e3f1f6;
+    --amber: #e9a23b;
+    --night: #0f1e33;
+    --font-display: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+    --font-body: 'IBM Plex Sans', 'Segoe UI', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.55; margin: 0; }
+  .wrap { max-width: 1180px; margin-inline: auto; padding-inline: 20px; padding-block: 40px 64px; }
+  h1, h2 { font-family: var(--font-display); margin: 0; text-wrap: balance; }
+  p { margin: 0; }
+
+  .brief { display: grid; gap: 12px; max-width: 46em; }
+  .brief h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -0.02em; }
+  .brief p { color: var(--muted); font-size: 16px; }
+  .brief .how { color: var(--ink); }
+
+  .round { margin-top: 40px; display: grid; gap: 16px; }
+  .round-head { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+  .round-head h2 { font-size: 24px; font-weight: 800; letter-spacing: -0.01em; }
+  .round-head span { color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: grid; grid-template-rows: auto 1fr; min-width: 0; }
+  .stage { display: grid; grid-template-columns: 1fr 1fr; }
+  .tile { display: grid; place-items: center; padding: 28px; aspect-ratio: 1.25; }
+  .tile svg { width: min(170px, 100%); height: auto; }
+  .tile.light { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .tile.dark { background: var(--night); }
+
+  .meta { padding: 18px 22px 22px; display: grid; gap: 14px; align-content: start; }
+  .title-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .title-row h2 { font-size: 22px; font-weight: 800; letter-spacing: -0.01em; }
+  .pick { background: #fbf1e2; color: #8a5304; border: 1px solid #efd9b4; font-size: 12px; font-weight: 600; border-radius: 999px; padding: 2px 10px; }
+  .idea { color: var(--muted); max-width: 60ch; }
+
+  .sizes { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .app { width: 64px; height: 64px; border-radius: 16px; background: var(--soft); display: grid; place-items: center; box-shadow: inset 0 0 0 1px rgba(11, 106, 136, 0.12); }
+  .app svg { width: 46px; height: 46px; }
+  .sz { display: grid; place-items: center; }
+  .s32 svg { width: 32px; height: 32px; }
+  .s16 svg { width: 16px; height: 16px; }
+  .sz-label { font-size: 12px; color: var(--muted); }
+
+  .lockup { border-top: 1px solid var(--line); padding-top: 14px; }
+  .lockup svg { width: min(300px, 100%); height: auto; display: block; }
+  .files { font-family: var(--font-mono); font-size: 12px; color: var(--muted); overflow-wrap: break-word; }
+
+  @media (max-width: 900px) { .grid { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 420px) { .tile { padding: 18px; } }
+</style>
+
+<div class="wrap">
+  <header class="brief">
+    <h1>Domain Trail logos</h1>
+    <p>Sixteen directions for a DT monogram, each built from something the site actually does: globes and satellites, maps and trails, domain extensions, signals to registries and the search box. They use the site's colours: navy, ocean teal, signal cyan, and amber for the moment a name is found.</p>
+    <p class="how">Judge them at 16 px first. A mark that still reads at that size will work as the browser-tab icon, and the bigger sizes will look after themselves.</p>
+  </header>
+
+  <section class="round" aria-labelledby="round-2">
+    <div class="round-head"><h2 id="round-2">Round 2</h2><span>09 to 16 · new styles: maps, pins, woven letters, bold shapes and a hand-drawn line</span></div>
+    <div class="grid">
+    <article class="card" id="09-compass">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#F2B451" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#5CCBEA" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#F2B451"/>
+<path d="M54 62H66L60 86Z" fill="#3FB8DA"/>
+<circle cx="60" cy="62" r="3.4" fill="#0F1E33" stroke="#FFFFFF" stroke-width="2"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Compass</h2></div>
+        <p class="idea">The D is a compass dial with bearing marks, and the T is the needle under a bar, its amber half pointing north. Finding your way to the right name.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none">
+<path d="M61.5 32.0L62.5 28.1" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 34.9L70.5 31.4" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 39.5L77.3 36.7" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 45.5L82.6 43.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M82.0 52.5L85.9 51.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M78.0 60.0L87.0 60.0" stroke="#E9A23B" stroke-width="3" stroke-linecap="round"/>
+<path d="M82.0 67.5L85.9 68.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M79.1 74.5L82.6 76.5" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M74.5 80.5L77.3 83.3" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M68.5 85.1L70.5 88.6" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M61.5 88.0L62.5 91.9" stroke="#1AA9D6" stroke-width="2" stroke-linecap="round"/>
+<path d="M34 22V98M34 22H54A38 38 0 0 1 54 98H34" stroke="#0F1E33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M47 33H73" stroke="#0F1E33" stroke-width="6" stroke-linecap="round"/>
+</g>
+<path d="M60 39L66 62H54Z" fill="#E9A23B"/>
+<path d="M54 62H66L60 86Z" fill="#0B6A88"/>
+<circle cx="60" cy="62" r="3.4" fill="#FFFFFF" stroke="#0F1E33" stroke-width="2"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/09-compass/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="10-folded-map">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-p1-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p1-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-p1-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p1-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p1-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p1-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p1-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-p2-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p2-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3FB8DA"/><stop offset="1" stop-color="#2A8FB0"/></linearGradient>
+<linearGradient id="10-folded-map-p2-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5CCBEA"/><stop offset="1" stop-color="#3FB8DA"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p2-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p2-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p2-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p2-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#0F1E33" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#F2B451" stroke="#0F1E33" stroke-width="2.5"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Folded Map</h2><span class="pick">My pick</span></div>
+        <p class="idea">The D is a folded paper map in three panels, and the T is a dashed route drawn across it, ending at an amber pin.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-p3-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p3-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-p3-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p3-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p3-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p3-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p3-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-p4-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p4-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-p4-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p4-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p4-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p4-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p4-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="10-folded-map-p5-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p5-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-p5-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p5-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p5-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p5-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p5-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<defs><clipPath id="10-folded-map-p6-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-p6-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-p6-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-p6-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-p6-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-p6-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-p6-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/10-folded-map/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="11-pin">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="11-pin-p1-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p1-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="11-pin-p2-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5CCBEA"/><stop offset="1" stop-color="#3FB8DA"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#F2B451" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p2-pin)"/>
+<g fill="none" stroke="#0F1E33" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Pin</h2></div>
+        <p class="idea">A location pin with DT inside. The T's stem runs all the way down into the pin's point, so the letters drop the pin on the spot.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="11-pin-p3-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p3-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="11-pin-p4-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p4-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="11-pin-p5-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p5-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<defs><linearGradient id="11-pin-p6-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-p6-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/11-pin/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="12-linked">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#0B6A88" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#0F1E33" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#0B6A88" stroke-width="9"/>
+</g>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#3FB8DA" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#0F1E33" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#0F1E33" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#3FB8DA" stroke-width="9"/>
+</g>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Linked</h2></div>
+        <p class="idea">The T hangs through the D like two links of a chain, over the top and under the bowl, the way a name and its domain belong together.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#0B6A88" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#0F1E33" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#0B6A88" stroke-width="9"/>
+</g>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#0B6A88" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#0F1E33" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#0B6A88" stroke-width="9"/>
+</g>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#0B6A88" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#0F1E33" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#0B6A88" stroke-width="9"/>
+</g>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linejoin="round">
+<path d="M36 24V96M36 24H56A36 36 0 0 1 56 96H36" stroke="#0B6A88" stroke-width="9" stroke-linecap="round"/>
+<path d="M66 16V34" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M40 12H92M66 12V110" stroke="#0F1E33" stroke-width="9" stroke-linecap="round"/>
+<path d="M74 91.2A36 36 0 0 1 58 95.9" stroke="#FFFFFF" stroke-width="17"/>
+<path d="M76 89.9A36 36 0 0 1 56 96" stroke="#0B6A88" stroke-width="9"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/12-linked/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="13-signpost">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#1AA9D6" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#0F1E33" stroke-width="8"/>
+<path d="M24 22H56" stroke="#0F1E33" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#0B6A88"/>
+<path d="M52 56H72" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#5CCBEA" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M24 22H56" stroke="#FFFFFF" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#3FB8DA"/>
+<path d="M52 56H72" fill="none" stroke="#0F1E33" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Signpost</h2></div>
+        <p class="idea">A trail signpost: the post and its cap are the T, and the D is the sign pointing the way, with a dashed route to an amber stop.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#1AA9D6" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#0F1E33" stroke-width="8"/>
+<path d="M24 22H56" stroke="#0F1E33" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#0B6A88"/>
+<path d="M52 56H72" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#1AA9D6" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#0F1E33" stroke-width="8"/>
+<path d="M24 22H56" stroke="#0F1E33" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#0B6A88"/>
+<path d="M52 56H72" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#1AA9D6" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#0F1E33" stroke-width="8"/>
+<path d="M24 22H56" stroke="#0F1E33" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#0B6A88"/>
+<path d="M52 56H72" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linecap="round">
+<path d="M22 106H58" stroke="#1AA9D6" stroke-width="4" opacity=".7"/>
+<path d="M40 22V104" stroke="#0F1E33" stroke-width="8"/>
+<path d="M24 22H56" stroke="#0F1E33" stroke-width="8"/>
+</g>
+<path d="M44 36H80A20 20 0 0 1 80 76H44Z" fill="#0B6A88"/>
+<path d="M52 56H72" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-dasharray="5 5"/>
+<circle cx="84" cy="56" r="5" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/13-signpost/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="14-path-cut">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#0F1E33"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#0B6A88"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#FFFFFF"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#3FB8DA"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#0F1E33" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Path Cut</h2><span class="pick">My pick</span></div>
+        <p class="idea">Bold D and T with a single path cutting through both, rising to an amber point. Strong as an app icon.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#0F1E33"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#0B6A88"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#0F1E33"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#0B6A88"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#0F1E33"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#0B6A88"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<path d="M12 22H38A38 38 0 0 1 38 98H12Z" fill="#0F1E33"/>
+<path d="M70 22H112V40H100V98H82V40H70Z" fill="#0B6A88"/>
+<path d="M2 106C36 100 68 70 106 22" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/>
+<circle cx="109" cy="17" r="6" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/14-path-cut/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="15-overlap">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-p1-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-p1-c)"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-p2-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#3FB8DA"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#5CCBEA"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#FFFFFF" clip-path="url(#15-overlap-p2-c)"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Overlap</h2></div>
+        <p class="idea">Two solid letters laid over each other, where the overlap turns navy. Simple, colourful and easy to recognise at any size.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-p3-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-p3-c)"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-p4-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-p4-c)"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><clipPath id="15-overlap-p5-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-p5-c)"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<defs><clipPath id="15-overlap-p6-c"><path d="M10 20H40A40 40 0 0 1 40 100H10Z"/></clipPath></defs>
+<path d="M10 20H40A40 40 0 0 1 40 100H10Z" fill="#0B6A88"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#1AA9D6"/>
+<path d="M54 20H112V40H93V100H73V40H54Z" fill="#0F1E33" clip-path="url(#15-overlap-p6-c)"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/15-overlap/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="16-script-trail">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#0F1E33" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#5CCBEA" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#FFFFFF" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Script Trail</h2></div>
+        <p class="idea">DT written in one hand-drawn line, like a route sketched on a map: it starts as a dotted trail and ends at an amber dot.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#0F1E33" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#0F1E33" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#0F1E33" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 104L10 100M14 97L18 94" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M24 92C25 70 26 46 28 26C52 18 74 34 72 60C70 84 52 96 36 94C52 93 74 98 84 90C87 70 88 46 88 28C88 20 78 19 72 26C86 23 100 21 110 18" stroke="#0F1E33" stroke-width="7"/>
+</g>
+<circle cx="112" cy="17" r="5.5" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/16-script-trail/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="round" aria-labelledby="round-1">
+    <div class="round-head"><h2 id="round-1">Round 1</h2><span>01 to 08 · globes, orbits, trails and signals</span></div>
+    <div class="grid">
+    <article class="card" id="01-meridian">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#0F1E33" stroke-width="9"/>
+<path d="M30 16H90" stroke="#0F1E33" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#E9A23B" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#5CCBEA" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#5CCBEA" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#5CCBEA" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#5CCBEA" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M30 16H90" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#5CCBEA" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#F2B451" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#F2B451" stroke="#0F1E33" stroke-width="2.5"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Meridian</h2><span class="pick">My pick</span></div>
+        <p class="idea">A globe in which the meridian is the D's spine and the bar over the north pole makes the T. A satellite circles it, the same picture as the search animation.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#0F1E33" stroke-width="9"/>
+<path d="M30 16H90" stroke="#0F1E33" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#E9A23B" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#0F1E33" stroke-width="9"/>
+<path d="M30 16H90" stroke="#0F1E33" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#E9A23B" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#0F1E33" stroke-width="9"/>
+<path d="M30 16H90" stroke="#0F1E33" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#E9A23B" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 16A44 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="3" opacity=".5"/>
+<path d="M60 16A22 44 0 0 0 60 104" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<path d="M20.8 40H60M16.5 60H60M20.8 80H60" stroke="#1AA9D6" stroke-width="2" opacity=".4"/>
+<ellipse cx="60" cy="60" rx="56" ry="15" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2" opacity=".35"/>
+<path d="M60 16A44 44 0 0 1 60 104Z" stroke="#0F1E33" stroke-width="9"/>
+<path d="M30 16H90" stroke="#0F1E33" stroke-width="9"/>
+<path d="M4 60A56 15 0 0 0 116 60" transform="rotate(-18 60 60)" stroke="#1AA9D6" stroke-width="2.5"/>
+<path d="M99.6 70.6A56 15 0 0 0 111.9 65.6" transform="rotate(-18 60 60)" stroke="#E9A23B" stroke-width="3" opacity=".6"/>
+</g>
+<circle cx="111.6" cy="48.6" r="5.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/01-meridian/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="02-orbit">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-p1-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p1-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-p2-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#F2B451" stop-opacity="0"/><stop offset="1" stop-color="#F2B451"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#3FB8DA" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p2-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#F2B451" stroke="#0F1E33" stroke-width="3"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Orbit</h2></div>
+        <p class="idea">The D is a satellite's path and the T stands inside it like a mast. An amber satellite leaves a light trail along the curve.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-p3-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p3-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-p4-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p4-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-p5-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p5-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<defs><linearGradient id="02-orbit-p6-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-p6-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/02-orbit/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="03-trailhead">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#3FB8DA"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#FFFFFF"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#3FB8DA"/>
+<circle cx="70" cy="97" r="3.2" fill="#3FB8DA" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Trailhead</h2></div>
+        <p class="idea">One path forks. Turn left and it bends into the D; go straight on and it becomes the T, then carries on as a dotted trail to an amber destination.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10">
+<path d="M70 50V74" stroke="#0B6A88"/>
+<path d="M24 14H98M24 14V74H46A24 24 0 0 0 70 50V14" stroke="#0F1E33"/>
+</g>
+<circle cx="70" cy="87" r="3.2" fill="#0B6A88"/>
+<circle cx="70" cy="97" r="3.2" fill="#0B6A88" opacity=".55"/>
+<circle cx="70" cy="109" r="6" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/03-trailhead/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="04-dot-dt">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#3FB8DA"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#3FB8DA"/>
+<circle cx="48" cy="69" r="16" stroke="#FFFFFF"/>
+<path d="M64 24V85" stroke="#FFFFFF"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#F2B451"/>
+</g>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>.dt</h2><span class="pick">My pick</span></div>
+        <p class="idea">Reads like a domain extension. The t's crossbar grows out of the d, so the two letters are one piece, and the dot in front is the amber dot every domain name has.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/04-dot-dt/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="05-pathfinder">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="05-pathfinder-p1-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#1AA9D6"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p1-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#FFFFFF"/>
+<circle cx="60" cy="89" r="6.5" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="05-pathfinder-p2-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3FB8DA"/><stop offset="1" stop-color="#5CCBEA"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p2-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#0F1E33"/>
+<circle cx="60" cy="89" r="6.5" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Pathfinder</h2></div>
+        <p class="idea">A solid D with the T cut out of it. The T points down to an amber "you are here" dot, like a marker on a trail map.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="05-pathfinder-p3-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#1AA9D6"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p3-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#FFFFFF"/>
+<circle cx="60" cy="89" r="6.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="05-pathfinder-p4-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#1AA9D6"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p4-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#FFFFFF"/>
+<circle cx="60" cy="89" r="6.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="05-pathfinder-p5-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#1AA9D6"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p5-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#FFFFFF"/>
+<circle cx="60" cy="89" r="6.5" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<defs><linearGradient id="05-pathfinder-p6-fill" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#1AA9D6"/></linearGradient></defs>
+<path d="M30 16H58A44 44 0 0 1 58 104H30A8 8 0 0 1 22 96V24A8 8 0 0 1 30 16Z" fill="url(#05-pathfinder-p6-fill)"/>
+<path d="M37 36H83V48H66V78H54V48H37Z" fill="#FFFFFF"/>
+<circle cx="60" cy="89" r="6.5" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/05-pathfinder/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="06-constellation">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="50" cy="33" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="87" r="7" fill="#1AA9D6" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#1AA9D6"/>
+<circle cx="23" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="50" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="75" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="84" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="102" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="66" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#E9A23B"/>
+<circle cx="93" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#5CCBEA" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#5CCBEA" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="32" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="41" cy="33" r="8" fill="#F2B451" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#F2B451"/>
+<circle cx="50" cy="33" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#FFFFFF"/>
+<circle cx="14" cy="51" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#FFFFFF"/>
+<circle cx="14" cy="60" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#FFFFFF"/>
+<circle cx="14" cy="69" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#FFFFFF"/>
+<circle cx="14" cy="78" r="3.8" fill="#FFFFFF"/>
+<circle cx="23" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#FFFFFF"/>
+<circle cx="14" cy="87" r="7" fill="#5CCBEA" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#5CCBEA"/>
+<circle cx="23" cy="87" r="3.8" fill="#FFFFFF"/>
+<circle cx="32" cy="87" r="3.8" fill="#FFFFFF"/>
+<circle cx="41" cy="87" r="3.8" fill="#FFFFFF"/>
+<circle cx="50" cy="87" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="75" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="84" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="33" r="3.8" fill="#FFFFFF"/>
+<circle cx="102" cy="33" r="8" fill="#F2B451" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#F2B451"/>
+<circle cx="66" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#FFFFFF"/>
+<circle cx="93" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#F2B451" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#F2B451"/>
+<circle cx="93" cy="87" r="1.8" fill="#5CCBEA" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#5CCBEA" opacity=".35"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Constellation</h2></div>
+        <p class="idea">DT drawn with the same dot grid as the globe's continents. Amber stars mark the corners, joined by a signal arc.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="50" cy="33" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="87" r="7" fill="#1AA9D6" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#1AA9D6"/>
+<circle cx="23" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="50" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="75" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="84" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="102" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="66" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#E9A23B"/>
+<circle cx="93" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="50" cy="33" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="87" r="7" fill="#1AA9D6" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#1AA9D6"/>
+<circle cx="23" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="50" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="75" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="84" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="102" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="66" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#E9A23B"/>
+<circle cx="93" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="50" cy="33" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="87" r="7" fill="#1AA9D6" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#1AA9D6"/>
+<circle cx="23" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="50" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="75" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="84" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="102" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="66" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#E9A23B"/>
+<circle cx="93" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<path d="M41 33Q71.5 4 102 33" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+<path d="M14 87Q49 110 84 87" fill="none" stroke="#1AA9D6" stroke-width="1.6" stroke-linecap="round" opacity=".5" stroke-dasharray="2 4"/>
+<circle cx="14" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="41" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="50" cy="33" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="14" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="23" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="32" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="41" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="50" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="14" cy="87" r="7" fill="#1AA9D6" opacity=".25"/>
+<circle cx="14" cy="87" r="3.8" fill="#1AA9D6"/>
+<circle cx="23" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="32" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="41" cy="87" r="3.8" fill="#0F1E33"/>
+<circle cx="50" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="75" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="84" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="33" r="3.8" fill="#0F1E33"/>
+<circle cx="102" cy="33" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="102" cy="33" r="4.2" fill="#E9A23B"/>
+<circle cx="66" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="42" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="42" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="51" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="51" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="60" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="60" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="69" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="69" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="78" r="3.8" fill="#0F1E33"/>
+<circle cx="93" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="78" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="66" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="75" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="84" cy="87" r="8" fill="#E9A23B" opacity=".22"/>
+<circle cx="84" cy="87" r="4.2" fill="#E9A23B"/>
+<circle cx="93" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+<circle cx="102" cy="87" r="1.8" fill="#1AA9D6" opacity=".35"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/06-constellation/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="07-signal">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#0B6A88" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#0F1E33" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#0F1E33" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#5CCBEA" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#3FB8DA" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#FFFFFF" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#FFFFFF" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#F2B451" stroke="#0F1E33" stroke-width="3"/>
+</g>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Signal</h2></div>
+        <p class="idea">The T is a broadcast mast and its outermost wave closes the D. It shows the moment the site asks the registries about your name.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#0B6A88" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#0F1E33" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#0F1E33" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#0B6A88" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#0F1E33" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#0F1E33" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#0B6A88" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#0F1E33" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#0F1E33" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g transform="translate(13 0)">
+<g fill="none" stroke-linecap="round">
+<path d="M38 48A13 13 0 0 1 38 74" stroke="#1AA9D6" stroke-width="5"/>
+<path d="M38 36A25 25 0 0 1 38 86" stroke="#0B6A88" stroke-width="6"/>
+<path d="M38 24A37 37 0 0 1 38 98" stroke="#0F1E33" stroke-width="9"/>
+<path d="M14 24H62M38 24V98" stroke="#0F1E33" stroke-width="9"/>
+</g>
+<circle cx="38" cy="61" r="6" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/07-signal/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    <article class="card" id="08-caret">
+      <div class="stage">
+        <div class="tile light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#0F1E33" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#0B6A88" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#1AA9D6"/>
+<circle cx="72" cy="70" r="3.6" fill="#1AA9D6" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#E9A23B"/>
+</svg></div>
+        <div class="tile dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#FFFFFF" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#3FB8DA" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#5CCBEA"/>
+<circle cx="72" cy="70" r="3.6" fill="#5CCBEA" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#F2B451"/>
+</svg></div>
+      </div>
+      <div class="meta">
+        <div class="title-row"><h2>Caret</h2></div>
+        <p class="idea">The D is a search box and the T is the text cursor inside it, followed by dots that turn amber as a name is found.</p>
+        <div class="sizes" aria-label="Small sizes">
+          <span class="app"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#0F1E33" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#0B6A88" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#1AA9D6"/>
+<circle cx="72" cy="70" r="3.6" fill="#1AA9D6" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s32"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#0F1E33" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#0B6A88" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#1AA9D6"/>
+<circle cx="72" cy="70" r="3.6" fill="#1AA9D6" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz s16"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#0F1E33" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#0B6A88" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#1AA9D6"/>
+<circle cx="72" cy="70" r="3.6" fill="#1AA9D6" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#E9A23B"/>
+</svg></span>
+          <span class="sz-label">app icon · 32 px · 16 px</span>
+        </div>
+        <div class="lockup"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<g transform="translate(6 6) scale(0.5667)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M26 22H60A38 38 0 0 1 60 98H26A8 8 0 0 1 18 90V30A8 8 0 0 1 26 22Z" stroke="#0F1E33" stroke-width="8"/>
+<path d="M32 42H50M41 42V78" stroke="#0B6A88" stroke-width="7"/>
+</g>
+<circle cx="60" cy="70" r="3.6" fill="#1AA9D6"/>
+<circle cx="72" cy="70" r="3.6" fill="#1AA9D6" opacity=".6"/>
+<circle cx="84" cy="70" r="4.6" fill="#E9A23B"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg></div>
+        <p class="files">logos/08-caret/ · mark.svg · mark-dark.svg · logo.svg · logo-dark.svg</p>
+      </div>
+    </article>
+    </div>
+  </section>
+</div>
+
+</body>
+</html>

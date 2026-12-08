@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<defs><linearGradient id="02-orbit-l-trail" gradientUnits="userSpaceOnUse" x1="60" y1="24" x2="82" y2="37">
+<stop offset="0" stop-color="#E9A23B" stop-opacity="0"/><stop offset="1" stop-color="#E9A23B"/></linearGradient></defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M34 24V96M34 24H54A36 36 0 0 1 54 96H34" stroke="#0B6A88" stroke-width="9"/>
+<path d="M46 44H76M61 44V80" stroke="#0F1E33" stroke-width="9"/>
+<path d="M60.3 24.6A36 36 0 0 1 81.6 36.9" stroke="url(#02-orbit-l-trail)" stroke-width="9"/>
+</g>
+<circle cx="81.6" cy="36.9" r="7" fill="#E9A23B" stroke="#FFFFFF" stroke-width="3"/>
+</svg>

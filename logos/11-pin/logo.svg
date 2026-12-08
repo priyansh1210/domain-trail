@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&amp;display=swap');</style>
+<g transform="translate(6 6) scale(0.5667)">
+<defs><linearGradient id="11-pin-ll-pin" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<ellipse cx="60" cy="112" rx="14" ry="3.5" fill="#E9A23B" opacity=".6"/>
+<path d="M60 110C51 96 22 76 22 46A38 38 0 0 1 98 46C98 76 69 96 60 110Z" fill="url(#11-pin-ll-pin)"/>
+<g fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M42 27H78"/>
+<path d="M60 27V94"/>
+<path d="M60 27A27 27 0 0 1 60 81"/>
+</g>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg>

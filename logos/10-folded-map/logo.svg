@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Domain Trail">
+<style>@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@800&amp;display=swap');</style>
+<g transform="translate(6 6) scale(0.5667)">
+<defs><clipPath id="10-folded-map-ll-d"><path d="M28 18H58A42 42 0 0 1 58 102H28A6 6 0 0 1 22 96V24A6 6 0 0 1 28 18Z"/></clipPath>
+<linearGradient id="10-folded-map-ll-f1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B6A88"/><stop offset="1" stop-color="#08506A"/></linearGradient>
+<linearGradient id="10-folded-map-ll-f2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1AA9D6"/><stop offset="1" stop-color="#0B6A88"/></linearGradient></defs>
+<g clip-path="url(#10-folded-map-ll-d)">
+<rect x="20" y="14" width="29" height="92" fill="url(#10-folded-map-ll-f2)"/>
+<path d="M49 14H76V106H49L49 14Z" fill="url(#10-folded-map-ll-f1)"/>
+<rect x="76" y="14" width="30" height="92" fill="url(#10-folded-map-ll-f2)"/>
+</g>
+<path d="M32 40H84M58 40V74" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-dasharray="7 6"/>
+<circle cx="58" cy="85" r="6.5" fill="#E9A23B" stroke="#FFFFFF" stroke-width="2.5"/>
+</g>
+<text x="90" y="52" font-family="Manrope, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="33" letter-spacing="-0.6"><tspan fill="#0F1E33">Domain</tspan><tspan fill="#0B6A88"> Trail</tspan></text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Domain Trail">
+<g transform="translate(0 6)">
+<g fill="none" stroke-width="10" stroke-linecap="round">
+<path d="M64 50H106" stroke="#0B6A88"/>
+<path d="M88 34V72A13 13 0 0 0 101 85" stroke="#0B6A88"/>
+<circle cx="48" cy="69" r="16" stroke="#0F1E33"/>
+<path d="M64 24V85" stroke="#0F1E33"/>
+</g>
+<circle cx="18" cy="83" r="7" fill="#E9A23B"/>
+</g>
+</svg>
